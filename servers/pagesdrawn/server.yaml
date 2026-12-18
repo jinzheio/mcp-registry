@@ -1,0 +1,16 @@
+name: pagesdrawn
+type: remote
+meta:
+  category: media
+  tags:
+    - media
+    - comics
+    - design
+    - remote
+about:
+  title: PagesDrawn
+  description: Consistent-character AI comic and KDP storybook studio with vector bubbles and video export.
+  icon: https://raw.githubusercontent.com/pagesdrawn/pagesdrawn-mcp/main/logo.png
+remote:
+  transport_type: streamable-http
+  url: https://pagesdrawn.com/mcp
